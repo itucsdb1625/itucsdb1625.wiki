@@ -8,43 +8,23 @@ This page is created to present working progress of Berkay Koksal and his provid
 3. Learn how to connect the database in order to start working on it
 
 *Details of tasks*
-_1. Navigation Menu_
+_2. HTML Page_
 
-HTML code sample:
+Used very basic textboxes and buttons to get user information for now
 ----
-<ul class="topnav" id="myTopnav">
-  <li><a href="#home">Home</a></li>
-  <li><a href="#news">News</a></li>
-  <li><a href="#contact">Contact</a></li>
-  <li><a href="#about">About</a></li>
-  <li class="icon">
-    <a href="javascript:void(0);" onclick="myFunction()">&#9776;</a>
-  </li>
-</ul>
+<input type="text" name="firstname">
+<input type="text" name="lastname">
+<button type="button" onclick=testfunction()>Register</button>
 ----
-CSS code sample:
-----
-ul.topnav {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color: #333;
-}
-ul.topnav li {float: left;}
-ul.topnav li a {
-    display: inline-block;
-    color: #f2f2f2;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-    transition: 0.3s;
-    font-size: 17px;
-ul.topnav li a:hover {background-color: #555;}
-ul.topnav li.icon {display: none;}
-----
-image::https://s18.postimg.org/fq5rs80pl/menu.png[Example navigation bar]
 
+JavaScript function to change outlooking of the current HTML document
+----
+var welcomemessage=document.getElementsByName('firstname')[0].value + " " +document.getElementsByName('lastname')[0].value+ " Has Joined to the Twitter Mini" ;
+document.getElementsByName("headertext")[0].innerHTML=welcomemessage;
+----
+image::https://s22.postimg.org/p1mb8efnl/ss3.png[Default Look]
+
+image::https://s9.postimg.org/s8o4flamn/ss4.png[After Registering Look]
 A block like this should be enough to start the project. In the future we can edit it and use some CSS to make it look better.
 
 
