@@ -2,17 +2,12 @@
 
 This page is created to present working progress of Berkay Koksal and his provided code's explaination in the project
 
-
 *Tasks Planned to be done*
-
 1. Design a navigation menu for the project mainpage
 2. Edit personal HTML page to add custom textboxes and button to test database connections
 3. Learn how to connect the database in order to start working on it
 
-
-
 *Details of tasks*
-
 _1. Navigation Menu_
 
 HTML code sample:
@@ -28,7 +23,6 @@ HTML code sample:
 </ul>
 ----
 CSS code sample:
-
 ----
 ul.topnav {
     list-style-type: none;
@@ -48,9 +42,7 @@ ul.topnav li a {
     font-size: 17px;
 ul.topnav li a:hover {background-color: #555;}
 ul.topnav li.icon {display: none;}
-
 ----
-
 image::https://s18.postimg.org/fq5rs80pl/menu.png[Example navigation bar]
 
 A block like this should be enough to start the project. In the future we can edit it and use some CSS to make it look better.
