@@ -10,6 +10,9 @@ This page is created to present working progress of Berkay Koksal and his provid
 3. Learn how to connect the database in order to start working on it
 
 
+
+*Details of tasks*
+
 _1. Navigation Menu_
 
 HTML code sample:
