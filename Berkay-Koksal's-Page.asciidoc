@@ -7,7 +7,7 @@ This page is created to present working progress of Berkay Koksal and his provid
 2. Edit personal HTML page to add custom textboxes and button to test database connections
 3. Learn how to connect the database in order to start working on it
 
-*Details of tasks*
+*Details of tasks in progress*
 _2. HTML Page_
 
 Used very basic textboxes and buttons to get user information for now
