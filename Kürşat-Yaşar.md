@@ -19,8 +19,10 @@ This website is created to learn database and connect this database to website. 
 {% block title %}Kursat's Page{% endblock %}
 {% block content %}`
 
-* Settings page is created and garnished with css by creating panels
+* Settings page is created and garnished with css by creating panels,
 
+
+![Settings](https://s14.postimg.org/bmlav9u8x/asdasd.png)
 
 
 
