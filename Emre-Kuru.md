@@ -1,4 +1,4 @@
-# Emre Kuru's page
+# Milestone 2
 
 I created a html file based on our template
 
