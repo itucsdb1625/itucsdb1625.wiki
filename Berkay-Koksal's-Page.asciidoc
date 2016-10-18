@@ -13,6 +13,7 @@ This page is created to present working progress of Berkay Koksal and his provid
 *Details of tasks in progress*
 
 _1_ Navigation Menu Insertion to HTML pages
+
 After adding our content block this html page can work from the main html with replacing the context on top of it. As seen in the picture below my page can wrk with the navigation menu now.
 
 image::https://s11.postimg.org/3uao4bw3n/ss5.png[]
