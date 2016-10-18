@@ -12,30 +12,28 @@ This page is created to present working progress of Berkay Koksal and his provid
 
 *Details of tasks in progress*
 
-
-_2. Sign Up HTML Page_
-
-Used very basic textboxes and buttons to get user information for now
-----
-<input type="text" name="firstname">
-<input type="text" name="lastname">
-<button type="button" onclick=testfunction()>Register</button>
-----
-
-JavaScript function to change outlooking of the current HTML document
-----
-var welcomemessage=document.getElementsByName('firstname')[0].value + " " +document.getElementsByName('lastname')[0].value+ " Has Joined to the Twitter Mini" ;
-document.getElementsByName("headertext")[0].innerHTML=welcomemessage;
-----
-image::https://s22.postimg.org/p1mb8efnl/ss3.png[Default Look]
-
-image::https://s9.postimg.org/s8o4flamn/ss4.png[After Registering Look]
-
-
 _1_ Navigation Menu Insertion to HTML pages
 After adding our content block this html page can work from the main html with replacing the context on top of it. As seen in the picture below my page can wrk with the navigation menu now.
 
 image::https://s11.postimg.org/3uao4bw3n/ss5.png[]
+
+
+_2. Sign Up HTML Page_
+
+Used very basic textboxes and buttons to get user information for now
+
+
+JavaScript functions tested on flask and bluemix to change outlooking of the current HTML document
+----
+var welcomemessage=document.getElementsByName('firstname')[0].value + " " +document.getElementsByName('lastname')[0].value+ " Has Joined to the Twitter Mini" ;
+document.getElementsByName("headertext")[0].innerHTML=welcomemessage;
+----
+image::https://s18.postimg.org/yc9d3wb3d/aaa1.png[Default Look]
+
+image::https://s4.postimg.org/h7cooniwd/aaa2.png[After Registering Look]
+
+
+
 
 
 A block like this should be enough to start the project. In the future we can edit it and use some CSS to make it look better.
