@@ -12,7 +12,8 @@ This page is created to present working progress of Berkay Koksal and his provid
 
 *Details of tasks in progress*
 
-_2. HTML Page_
+
+_2. Sign Up HTML Page_
 
 Used very basic textboxes and buttons to get user information for now
 ----
@@ -29,6 +30,14 @@ document.getElementsByName("headertext")[0].innerHTML=welcomemessage;
 image::https://s22.postimg.org/p1mb8efnl/ss3.png[Default Look]
 
 image::https://s9.postimg.org/s8o4flamn/ss4.png[After Registering Look]
+
+
+_1_ Navigation Menu Insertion to HTML pages
+After adding our content block this html page can work from the main html with replacing the context on top of it. As seen in the picture below my page can wrk with the navigation menu now.
+
+image::https://s11.postimg.org/3uao4bw3n/ss5.png[]
+
+
 A block like this should be enough to start the project. In the future we can edit it and use some CSS to make it look better.
 
 
