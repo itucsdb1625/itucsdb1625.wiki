@@ -19,6 +19,8 @@ After adding our content block this html page can work from the main html with r
 image::https://s11.postimg.org/3uao4bw3n/ss5.png[]
 
 
+
+
 _2. Sign Up HTML Page_
 
 Used very basic textboxes and buttons to get user information for now
