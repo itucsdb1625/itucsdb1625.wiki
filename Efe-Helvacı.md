@@ -34,7 +34,7 @@ Whole plan (for now):
 ![Add tweet page](https://s15.postimg.org/4o91tczkb/Ekran_Resmi_2016_10_18_16_59_47.png)
 
 
-Navigation menu is a sample block, we are planning to modify it in the future.
+_Navigation menu is a sample block, we are planning to modify it in the future._
 
 
 
