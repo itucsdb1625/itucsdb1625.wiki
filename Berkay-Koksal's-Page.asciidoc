@@ -1,3 +1,12 @@
+## Milestone 3
+USERS table is added with most important fields needed to start the project. In the following weeks more fields will be added to make it connectable with other tables.
+
+image::https://s17.postimg.org/v3alvu4kf/sql1.png[]
+
+
+
+
+
 ## Milestone 2
 
 This page is created to present working progress of Berkay Koksal and his provided code's explaination in the project
