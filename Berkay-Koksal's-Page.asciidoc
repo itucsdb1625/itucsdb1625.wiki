@@ -1,10 +1,14 @@
 ## MileStone 4
+Picture one: You fill out the form in /signup
+image::https://s11.postimg.org/xkvevvej7/image.png[]
 
-image::https://s22.postimg.org/lqfclyuod/image.png[]
 
-image::https://s22.postimg.org/mh82rqx1p/image.png[]
+Picture two: you data is added to the database directly
+image::https://s15.postimg.org/j67hv0qln/image.png[]
 
-image::https://s22.postimg.org/5uqiio43x/image.png[]
+
+Picture three: you can see the whole users database table from /adminuser
+image::https://s21.postimg.org/bmgphskfb/image.png[]
 
 
 
