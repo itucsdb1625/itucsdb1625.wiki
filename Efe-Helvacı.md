@@ -25,11 +25,11 @@ Whole plan (for now):
 
 ![Tweets Page](https://s15.postimg.org/rn15yj66j/Ekran_Resmi_2016_10_18_16_59_31.png)
 
-- **All Tweets Page :** All tweets from all users will be listed under this page. For now it's an empty page.
+- **All Tweets Page :** All tweets from all users will be listed under this page.
 
-![All tweets page](https://s15.postimg.org/jixn7j957/Ekran_Resmi_2016_10_18_16_59_37.png)
+![All tweets page](https://s14.postimg.org/57u342xsx/Ekran_Resmi_2016_10_30_21_21_29.png)
 
-- **Add Tweet Page :** Users will be able to add a tweet in this page. 
+- **Add Tweet Page :** Users are now able to tweet! On the other hand, there is no login page for now. So we can't know who is tweeting. For now tweets table don't have sender_id property.
 
 ![Add tweet page](https://s15.postimg.org/4o91tczkb/Ekran_Resmi_2016_10_18_16_59_47.png)
 
