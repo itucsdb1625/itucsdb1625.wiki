@@ -1,7 +1,9 @@
 ## MileStone 4
-Registering to the website is active through signup page now. The page calls an insert into function to add input to the database. The form filling checks will be added afterwards to the html file.
+image::https://s22.postimg.org/lqfclyuod/image.png[]
 
-image::https://s15.postimg.org/8q48v8q63/sqlbefore.png[]
+image::https://s22.postimg.org/mh82rqx1p/image.png[]
+
+image::https://s22.postimg.org/5uqiio43x/image.png[]
 
 
 
