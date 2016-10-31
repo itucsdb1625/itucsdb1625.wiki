@@ -2,24 +2,28 @@
 
 This page has been created to give information about my page's progress
 
-*What am I gonna do?*
+*Which one is my work?*
 
-1. Add some content to our page first of all :)
-2. Beautify it with a CSS framework like Bootstrap
-3. And lastly finish works related to database and connect it to the page
+- You can reach my page by clicking on "Messages" button in the navigator.
 
 *Details of page*
 
-I will update here as I add something to it. For now we have these:
+- When you click on "Messages" button you will see the messages sent so far. For now time section is not working though it has a column in the database table. If there is no entry in messages, it just says "No messages yet".
 
-A common navigator for all pages. Here is the code:
+- If you want to send some messages you can go "New Message" page by clicking the button below the table.
 
-    {% extends "layout.html" %}
-    {% block title %}Home Page{% endblock %}
-    {% block content %}
-    //rest of the code//
-    {% endblock %}
+![Screenshot](https://s18.postimg.org/hoxhceb61/ms3.png)
 
-There is a simple header and an image without CSS tricks.
+***
 
-![Screenshot](https://s14.postimg.org/z73uo4vht/Capture.png)
+- In this page you should give information about sender. Because session has not been implemented, this works like this.
+
+![Screenshot](https://s18.postimg.org/6180vlbex/ms3_2.png)
+
+***
+
+*Future imporements*
+
+- With the login and sessions, I can add better message system to our project.
+
+- Also I should use my teammate's database to do this.
