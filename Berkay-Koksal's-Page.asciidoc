@@ -1,4 +1,7 @@
 ## MileStone 4
+
+*INSERTION - ADDING A NEW USER*
+
 Picture one: You fill out the form in /signup
 
 image::https://s11.postimg.org/xkvevvej7/image.png[]
@@ -12,6 +15,16 @@ image::https://s15.postimg.org/j67hv0qln/image.png[]
 Picture three: you can see the whole users database table from /adminuser
 
 image::https://s21.postimg.org/bmgphskfb/image.png[]
+
+
+*DELETION - DELETING AN OLD USER*
+On adminuser page you can delete a user by using their ID to select
+
+image::https://s17.postimg.org/6zsh4fxgv/sqldelete.png[]
+
+*UPDATE - UPDATING AN OLD USER*
+
+image::https://s3.postimg.org/b8dgq1eyr/sqlupdate.png[]
 
 
 
