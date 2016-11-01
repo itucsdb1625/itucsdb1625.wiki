@@ -27,6 +27,7 @@ image::https://s17.postimg.org/6zsh4fxgv/sqldelete.png[]
 image::https://s3.postimg.org/b8dgq1eyr/sqlupdate.png[]
 
 
+Even admin user is not allowed to UPDATE the id because it might cause wrong query code to be sent to SQL. So that the id field is disabled during updating with basic javascript functions in that web page.
 
 ## Milestone 3
 USERS table is added with most important fields needed to start the project. In the following weeks more fields will be added to make it connectable with other tables.
