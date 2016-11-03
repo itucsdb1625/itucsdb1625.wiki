@@ -25,6 +25,9 @@ This website is created to learn database and connect this database to website. 
 ![Settings](https://s14.postimg.org/bmlav9u8x/asdasd.png)
 
 
+# MİLESTONE 4
+
+In this part I added followers and following sites under the profile page.
 
 
 
