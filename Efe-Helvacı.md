@@ -11,6 +11,8 @@ Whole plan (for now):
 - Users can search tweets
 - Users can edit tweets.
 
+#**Milestones 1 & 2**#
+
 ##Some sample pages are created with simple template##
 
 - **Home page :** Homepage consists of all pages including mine.
@@ -33,6 +35,17 @@ Whole plan (for now):
 
 ![Add tweet page](https://s15.postimg.org/4o91tczkb/Ekran_Resmi_2016_10_18_16_59_47.png)
 
+#**Milestones 3 & 4**#
+
+**Adding, listing, editing and deleting tweets all merged into one page: Tweets Page.**
+
+![Tweets Page](https://s4.postimg.org/u2ohl2gvh/Ekran_Resmi_2016_11_03_14_01_38.png)
+
+By choosing radio button next to tweet, anyone can delete or edit his/her tweet. After selecting tweet, user can immediately remove selected tweet by pressing **"Delete Selected Tweet"** button. If user wants to edit then have to select **"Update Selected Tweet"** button, then user will be directed to Editing tweet page, shown as below.
+
+![Edit Tweet Page](https://s14.postimg.org/dsd13vkoh/Ekran_Resmi_2016_11_03_14_10_21.png)
+
+After changing the content, tweet will be updated by pressing **"Update Tweet!"** button.
 
 _Navigation menu is a sample block, we are planning to modify it in the future._
 
