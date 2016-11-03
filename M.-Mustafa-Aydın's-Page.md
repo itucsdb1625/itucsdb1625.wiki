@@ -12,6 +12,8 @@ This page has been created to give information about my page's progress
 
 - If you want to send some messages you can go "New Message" page by clicking the button below the table.
 
+- [MS4 UPDATE] Now there are buttons for updating and deleting messages.
+
 ![Screenshot](https://s18.postimg.org/hoxhceb61/ms3.png)
 
 ***
@@ -22,7 +24,12 @@ This page has been created to give information about my page's progress
 
 ***
 
-*Future imporements*
+- After pressing update button in messages page, you will be redirected here. After you did your changes, you can confirm.
+
+![Screenshot](http://i.imgur.com/56tdWxW.png)
+
+***
+*Future improvements*
 
 - With the login and sessions, I can add better message system to our project.
 
