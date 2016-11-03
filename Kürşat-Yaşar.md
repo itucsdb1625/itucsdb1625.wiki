@@ -28,11 +28,11 @@ This website is created to learn database and connect this database to website. 
 # MİLESTONE 4
 
 ### In this part I added followers and following sites under the profile page.
-![](https://postimg.org/image/6uffsgu5l/)
+![](https://s12.postimg.org/r1svkrrn1/image.png)
 
 
 ### Because we do not have singin part for project I showed followers of only one user who name is berkay and I added delete and insert parts for followers(insert part will be used in following).
-![](https://postimg.org/image/ycpt6aju1/)
+![](https://s12.postimg.org/c0s0cwkq5/image.png)
 
 
 
