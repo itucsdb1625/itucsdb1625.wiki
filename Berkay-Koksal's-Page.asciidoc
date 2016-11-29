@@ -1,3 +1,22 @@
+## MileStone 5
+
+*Join/Select/Update*
+When a user is deleted we do not want to keep their followers or keep who is following them. So I joined following table with users once a user id is deleted all followings will also be deleted. When our friend who is in charge of followers/following page has added it to the profile we will test it on multiple user accounts.
+
+*Login Page*
+
+image::https://s18.postimg.org/6no6tkcg9/db5.png[]
+
+Login page is added to the homepage. User can either sign up or login if has login information. Once logged in homepage will call the profile page html and fill the necessary parts with users information. Mail will be used to select query here since email is unique. I tested and name lastname and mail addresses can be reached easyly. When followers and following page is also added under it web page will be ready to be used.
+
+
+*Admin Panel Update*
+
+image::https://s11.postimg.org/z4oanvdgj/db6.png[]
+
+I was using textboxes to add and delete people. I changed this part to have buttons for each user. Only ID cannot be edited even by the admin, but can only be deleted as a whole user.
+
+
 ## MileStone 4
 
 *INSERTION - ADDING A NEW USER*
