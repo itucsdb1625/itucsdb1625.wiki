@@ -14,6 +14,11 @@ I changed our messages screen to be more user friendly. Before user was seeing I
 
 When our friend who is in charge of followers/following page has added it to the profile and messages htmls we will test it on multiple user accounts.
 
+image::https://s13.postimg.org/ktdw5na2v/db7.png[]
+
+
+
+
 *Login Page*
 
 image::https://s18.postimg.org/6no6tkcg9/db5.png[]
