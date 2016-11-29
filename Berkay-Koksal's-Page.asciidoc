@@ -1,3 +1,7 @@
+TODO: Change login page to better one using session with libraries as shown in: http://web.itu.edu.tr/uyar/fad/logins.html[HERE]
+
+TODO: Change privacy settings after that so users cannot see admin panel
+
 ## MileStone 5
 
 *Join/Select/Update*
