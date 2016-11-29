@@ -47,6 +47,22 @@ By choosing radio button next to tweet, anyone can delete or edit his/her tweet.
 
 After changing the content, tweet will be updated by pressing **"Update Tweet!"** button.
 
+#**Milestones 5**#
+
+Now tweets are posted only by logged in user. If no one is logged in, system won't allow you to tweet anything.
+
+Date also added to tweets!
+
+![Tweet page](https://s22.postimg.org/tdu2qdw8h/Ekran_Resmi_2016_11_29_16_19_28.png)
+
+Tweet table now has a foreign key that references from registered users. This attribute holds the ID of the tweet owner.
+
+![Tweet table](https://s22.postimg.org/slrer6s1d/Ekran_Resmi_2016_11_29_00_04_06.png)
+
+While printing tweets to the screen, tweets are joined with users to get the user name and surname from tweet owner ID.
+
+![Join users & tweets](https://s22.postimg.org/68jo4dr3l/Ekran_Resmi_2016_11_29_00_03_49.png)
+
 _Navigation menu is a sample block, we are planning to modify it in the future._
 
 
