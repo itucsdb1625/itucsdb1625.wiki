@@ -6,6 +6,8 @@ When a user is deleted we do not want to keep their followers or keep who is fol
 
 Similarly when a user is updated we want his information also updated on other tables as well which is done by cascade updates. Now what is left: to use name surname instead of userid to create a better looking UI for user to see what he is looking at.
 
+I changed our messages screen to be more user friendly. Before user was seeing IDs as from to whom on messages now I joined messages table with users so that I could take ID as a bridge to reach name and surname. I showed FROM section as name surname on the HTML I left the other part for another group member.
+
 When our friend who is in charge of followers/following page has added it to the profile and messages htmls we will test it on multiple user accounts.
 
 *Login Page*
