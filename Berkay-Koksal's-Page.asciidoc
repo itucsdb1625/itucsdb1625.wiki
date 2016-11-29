@@ -1,6 +1,7 @@
 ## MileStone 5
 
 *Join/Select/Update*
+
 When a user is deleted we do not want to keep their followers or keep who is following them. So I joined following table with users once a user id is deleted all followings will also be deleted. When our friend who is in charge of followers/following page has added it to the profile we will test it on multiple user accounts.
 
 *Login Page*
